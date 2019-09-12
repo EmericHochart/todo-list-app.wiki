@@ -1,4 +1,4 @@
-Home
-Getting Started
-Technical Documentation
-Audit
+* Home
+* Getting Started
+* Technical Documentation
+* Audit
