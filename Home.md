@@ -5,14 +5,20 @@
 ***
 ## Mission
 
+This project was completed as part of Openclassroom's Front End Application Developer Training.
+
 ***
 ## Getting Started
 
+Follow the guide and discover the application through this user manual.
 
 ***
 
 ## Technical documentation
 
+This technical documentation is generated using [JSDoc 3](https://devdocs.io/jsdoc/) and hosted on Github Pages.
 
 ***
 ## Audit (French Edition)
+
+Audit compared with the competitor site. (Sorry currently only available in French)
