@@ -14,7 +14,7 @@ Follow the guide and discover the application through this user manual.
 
 ***
 
-## Technical documentation
+## [Technical Documentation](https://emerichochart.github.io/todo-list-app/)
 
 This technical documentation is generated using [JSDoc 3](https://devdocs.io/jsdoc/) and hosted on Github Pages.
 
