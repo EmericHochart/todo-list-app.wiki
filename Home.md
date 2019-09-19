@@ -19,6 +19,6 @@ Follow the guide and discover the application through this user manual.
 This technical documentation is generated using [JSDoc 3](https://devdocs.io/jsdoc/) and hosted on Github Pages.
 
 ***
-## Audit (French Edition)
+## [Audit](https://docs.google.com/document/d/13RrvH4dkZOeufh3iU1whbqzv1u_YoQQNBaa_HJyixWQ/edit?usp=sharing)
 
 Audit compared with the competitor site. (Sorry currently only available in French)
