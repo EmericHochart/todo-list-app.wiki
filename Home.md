@@ -8,7 +8,7 @@
 This project was completed as part of Openclassroom's Front End Application Developer Training.
 
 ***
-## Getting Started
+## [Getting Started](https://github.com/EmericHochart/todo-list-app/wiki/Getting-Started)
 
 Follow the guide and discover the application through this user manual.
 
