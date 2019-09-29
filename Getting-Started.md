@@ -2,45 +2,45 @@
 
 To-do List App is a web application that allows you to create and manage a todo list.
 
-You can add, edit, or delete a item into your created list. The item is stored locally in your browser.
+You can add, edit, or delete a task into your created list. The task is stored locally in your browser.
 
 Home Page : 
 
 ![Home Page](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_accueil.png)
 
-## Add an item
+## Add a task
 
-Pour ajouter une nouvelle tâche, cliquez dans la zone avec l'indication "What needs to be done?"
+For the new task, click in the box with the indication "What needs to be done?"
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item.png)
 
-puis écrivez le titre de votre tâche avant d'appuyer sur entrée.
+then write the title of your task before pressing enter
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item2.png)
 
-Vous vous situez dans l'onglet All et le nombre total de tâches est indiqué à gauche 
+You are in the "All" tab and the total number of tasks is indicated on the left
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item3.png)
 
-## Update an item
+## Update a task
 
-Pour modifier une tâche existante, il suffit de double-cliquer sur le titre de cette tâche, de modifier le texte et d'appuyer à nouveau sur entrée pour valider la modification.
+To modify an existing task, simply double-click on the title of this task, modify the text and press enter again to validate the update
 
-![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item3.png)
+![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item2.png)
 
-## Define an item as completed
+## Define a task as completed
 
-Pour indiquer qu'une tâche est terminée, cliquez sur la croix à droite du titre. 
+To indicate that a task is complete, click on the cross to the right of the title 
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_clear_complete_item.png)
 
-La tâche sera placée dans la liste des tâches terminées et le titre sera barré pour indiquer que la tâche est terminée. 
+The task will be placed in the list of completed tasks and the title will be crossed out to indicate that the task has been completed 
 
-Vous pourrez dans cette liste supprimer définitivement la tâche en appuyant sur le bouton "Clear completed"
+In this list, you will be able to permanently delete the task by pressing the "Clear completed" button
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear.png)
 
-Dans ce cas, les listes "Completed" et "All" ne comporteront plus la tâche terminée !
+In this case, the "Completed" and "All" lists will no longer include the completed task!
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear2.png)
 
@@ -48,20 +48,16 @@ Dans ce cas, les listes "Completed" et "All" ne comporteront plus la tâche term
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear3.png)
  
 
-## Changer le statut d'une tâche
+## Change the status of a task
 
-Vous pouvez en cliquant sur le rond à gauche du titre d'une tâche terminée, changer le statut de cette tâche en tâche active. Elle passe de "terminée" à "active"
+By clicking on the circle to the left of the title of a completed task, you can change the status of this task to an active task. It goes from "completed" to "active"
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_item.png)
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_All.png)
 
-et inversement
+and vice versa
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear3.png)
 
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_multi.png)
-
-
-
-
