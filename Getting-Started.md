@@ -26,7 +26,7 @@ Vous vous situez dans l'onglet All et le nombre total de tâches est indiqué à
 
 Pour modifier une tâche existante, il suffit de double-cliquer sur le titre de cette tâche, de modifier le texte et d'appuyer à nouveau sur entrée pour valider la modification.
 
-![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item.png)
+![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_add_item3.png)
 
 ## Define an item as completed
 
@@ -45,7 +45,7 @@ Dans ce cas, les listes "Completed" et "All" ne comporteront plus la tâche term
 ![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear2.png)
 
 
-![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear2.png)
+![Add item](https://raw.githubusercontent.com/EmericHochart/todo-list-app/master/docs/images/todo_complete_clear3.png)
  
 
 ## Changer le statut d'une tâche
